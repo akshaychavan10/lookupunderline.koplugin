@@ -16,7 +16,7 @@ A [KOReader](https://github.com/koreader/koreader) plugin that underlines every 
 ## Installation
 
 1. On this page, choose **Code → Download ZIP** and unzip it.
-2. Rename the folder from `lookupunderline.koplugin-main` to `lookupunderline.koplugin`. KOReader only loads folders whose name ends in `.koplugin`.
+2. Rename the folder from `lookupunderline.koplugin-main` to `lookupunderline.koplugin`. KOReader only loads folders whose name ends in `.koplugin`
 3. Copy the folder into `koreader/plugins/` on your device.
 4. Restart KOReader and open a book.
 
