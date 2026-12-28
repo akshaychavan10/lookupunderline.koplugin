@@ -33,4 +33,8 @@ To remove a word, tap it and choose **Stop underlining this word**, or use **Und
 
 ## Compatibility
 
-Tested with the Linux desktop builds of KOReader 2025.10 and 2026.07. Not yet tested on an e-reader; reports are welcome.
+Confirmed working by the author on KOReader 2026.07.1. Also tested with the Linux desktop builds of 2025.10 and 2026.07. Reports from other devices and versions are welcome.
+
+## License
+
+[AGPL-3.0](LICENSE), the same license as KOReader.
