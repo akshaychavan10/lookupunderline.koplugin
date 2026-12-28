@@ -1,0 +1,1 @@
+# lookupunderline.koplugin
